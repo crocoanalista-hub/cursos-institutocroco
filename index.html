@@ -173,6 +173,16 @@
     border-radius: 11px;
   }
 
+  /* Card em HTML no mesmo formato dos banners (1024x288) */
+  .banner-html {
+    aspect-ratio: 1024 / 288; display: flex; flex-direction: column; justify-content: center;
+    padding: 0 7%; text-decoration: none; color: #fff; container-type: inline-size;
+    background: linear-gradient(90deg, #0b0b0b 0%, #3a2c06 45%, #b08a1e 100%);
+  }
+  .banner-html .t { font-family: 'DM Sans', sans-serif; font-weight: 400; font-size: 9cqw; line-height: 1.05; white-space: nowrap; letter-spacing: 0.01em; }
+  .banner-html .s { font-family: 'DM Sans', sans-serif; font-size: 3.1cqw; margin-top: 1.2cqw; white-space: nowrap; color: #f3f3f3; }
+  .banner-html .s b { font-weight: 700; }
+  .banner-html .selo { position: absolute; right: 6%; top: 50%; transform: translateY(-50%); font-size: 12cqw; opacity: 0.9; }
   .course-btn.whatsapp { border-color: rgba(37, 211, 102, 0.2); }
 
   .course-btn.whatsapp:hover {
@@ -229,6 +239,12 @@
 
   <a class="course-btn" href="ebooksgratuitos/">
     <img src="https://institutocroco.com.br/wp-content/uploads/2024/09/Ebookkk-1024x288.png" alt="E-books Gratuitos" loading="lazy">
+  </a>
+
+  <a class="course-btn banner-html" href="https://app.institutocroco.com.br/aula-experimental?origem=site-cursos">
+    <span class="t">Aula Experimental</span>
+    <span class="s">Assista <b>gratuitamente</b> à introdução da Psicanálise</span>
+    <span class="selo" aria-hidden="true">🎓</span>
   </a>
 
   <a class="course-btn" href="https://app.institutocroco.com.br/minicursos" target="_blank" rel="noopener">
